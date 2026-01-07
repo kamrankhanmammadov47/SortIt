@@ -1,0 +1,6 @@
+# Temporary undo logs
+undo_log.json
+
+# Python cache
+__pycache__/
+*.pyc
